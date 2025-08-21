@@ -1,6 +1,6 @@
 
 export default {
-  basePath: '/',
+  basePath: '/samesh.dev',
   supportedLocales: {
   "en-US": ""
 },
